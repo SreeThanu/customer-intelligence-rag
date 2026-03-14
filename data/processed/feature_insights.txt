@@ -1,0 +1,8 @@
+Customers with shorter tenure show higher churn probability. Those with tenure ≤12 months churn at 47.4%. Average tenure is 18 months for churned vs 38 months for retained customers.
+Higher monthly charges correlate with increased churn risk. Churned customers pay $74.44/month on average vs $61.27/month for retained — a $13.18 gap.
+Customers with more subscribed services churn less frequently. Average service count is 4.2 for retained vs 4.1 for churned customers. Service bundling reduces churn.
+High-value customers tend to remain longer with the company. Customers above median CLV ($1,394) churn at 18.8% vs 34.3% for those below.
+Long-term customers (tenure >24 months) are significantly more stable, churning at only 14.0% compared to 41.5% for short-term customers. The first 24 months are the critical retention window.
+High-value customers (top 25% by MonthlyCharges) churn at 32.7%, which is higher than standard customers at 24.4%.
+Average monthly spend for churned customers is $74.43 vs $64.15 for retained. Higher per-month spending is linked to churn, suggesting price sensitivity.
+RandomForest feature importance analysis ranks tenure (0.2004), MonthlyCharges (0.1898), and average_monthly_spend (0.1583) as the top predictors of churn.

@@ -1,0 +1,9 @@
+The XGBoost churn prediction model achieves 85.1% ROC-AUC, 52.0% precision, and 80.4% recall on held-out test data.
+The top 5 most influential features for churn prediction are: Contract_Two year, Contract_One year, InternetService_Fiber optic, PaymentMethod_Electronic check, InternetService_No.
+Two-year contracts show the lowest churn rates. Long-term commitment reduces churn risk dramatically.
+Customers on annual contracts churn far less than month-to-month. Contract upgrades are a proven retention lever.
+Fiber optic customers churn at higher rates, possibly due to higher prices or service quality issues.
+Electronic check payment method is associated with higher churn — the manual process may reflect lower engagement.
+Customers with shorter tenure are significantly more likely to churn. The first 12 months are the highest-risk period.
+Paperless billing customers churn more, possibly reflecting lower engagement with company communications.
+Contract type is one of the strongest predictors of churn. Month-to-month customers should be primary targets for retention campaigns.

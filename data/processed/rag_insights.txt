@@ -1,0 +1,13 @@
+The overall customer churn rate is 26.5% across 7,043 customers. 1,869 customers have churned while 5,174 are retained.
+Customers with tenure less than 12 months show the highest churn probability at 47.4%. Long-tenure customers (>48 months) churn at only 9.5%. Average tenure for churned customers is 18 months vs 38 months for retained.
+Higher monthly charges are associated with increased churn risk. Churned customers pay an average of $74.44/month compared to $61.27/month for retained customers — a $13.18 difference.
+Customers with month-to-month contracts churn at 42.7%, which is 15.1x higher than two-year contract customers (2.8%). One-year contracts churn at 11.3%. Contract upgrades are the most impactful retention strategy.
+Customers using Electronic check have the highest churn rate at 45.3%. Customers using Credit card (automatic) churn the least at 15.2%. Incentivizing automatic payment methods can reduce churn.
+Internet service type 'DSL' has a churn rate of 19.0%.
+Internet service type 'Fiber optic' has a churn rate of 41.9%.
+Internet service type 'No' has a churn rate of 7.4%.
+Senior citizens make up 16.2% of the customer base but churn at 41.7% compared to 23.6% for non-seniors — nearly 1.8x the rate.
+Customers without OnlineSecurity churn at 41.8% vs 14.6% with it. Bundling OnlineSecurity reduces churn by 27.2 percentage points.
+Customers without TechSupport churn at 41.6% vs 15.2% with it. Bundling TechSupport reduces churn by 26.5 percentage points.
+Customers without OnlineBackup churn at 39.9% vs 21.5% with it. Bundling OnlineBackup reduces churn by 18.4 percentage points.
+High-value customers (total revenue >= $3,786) churn at 14.5% vs 30.6% for others. Retaining high-value customers protects 10,060,890 in lifetime revenue.
