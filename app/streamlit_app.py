@@ -118,11 +118,7 @@ def main():
 
     elif page == "Customer Segmentation":
         from app.components.churn_dashboard import render_segmentation
-        render_segmentation(df)
-
-        st.subheader("Segment Descriptions")
-        for desc in seg_desc:
-            st.markdown(f"- {desc}")
+        render_segmentation(df, seg_descriptions=seg_desc)
 
     elif page == "Churn Prediction":
         from app.components.churn_dashboard import render_churn_overview, render_prediction_form
